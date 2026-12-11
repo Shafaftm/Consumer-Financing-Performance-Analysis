@@ -45,12 +45,11 @@ The analysis was conducted using Microsoft Excel, covering data cleaning, valida
 
 ## Dashboard Preview
 
-
 ### Application Performance Dashboard
-Add application dashboard screenshot here.
+<img width="1012" height="592" alt="Application Performance Dashboard" src="https://github.com/user-attachments/assets/66901188-72e2-49a8-880e-ee233b76fbb1" />
 
 ### Payment Performance Dashboard
-Add payment dashboard screenshot here.
+<img width="1025" height="597" alt="Payment Performance Dahboard" src="https://github.com/user-attachments/assets/156e285a-4218-43a0-a3f5-80fe793ab308" />
 
 ## Project Deliverables
 - Excel Workbook
